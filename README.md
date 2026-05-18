@@ -1,1 +1,1 @@
-# Hey, I am Araz Omarov - _Frontend Developer_ & _Cyber Security Student_
+## Hey, I am Araz Omarov - __Frontend Developer__ &  __Cyber Security Student__
